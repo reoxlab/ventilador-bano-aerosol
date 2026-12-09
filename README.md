@@ -55,6 +55,6 @@ Threads, YouTube y X). Texto en `texto-publicacion.md`.
 
 ## Nota
 
-Los valores del reel original son referencia, no objetivo: este
+Los valores medidos son referencia, no objetivo: este
 vídeo reporta lo medido. La fuente del reel queda solo en el SPEC
 interno; el vídeo y el texto no llevan leyenda de crédito.
