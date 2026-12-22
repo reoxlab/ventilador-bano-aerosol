@@ -3,7 +3,7 @@
 Vídeo Reox Lab (45 s, 1080×1920, 30 fps) que compara la concentración
 de aerosol en un baño de 12,5 m³ tras una descarga, con el extractor
 apagado y encendido. Simulación AeroJAX (LBM D2Q9 + LES Smagorinsky)
-en CPU, en HAL.
+en CPU, en local.
 
 ## El caso
 
@@ -48,10 +48,7 @@ en CPU, en HAL.
   de 4 x10³/L: en 60 s el extractor solo renueva el 12 % del aire;
   para limpiar el cuarto hacen falta minutos)
 
-## Publicación
-
-Vie 12 feb 2027, 19:00 CST, en las 5 redes (Facebook, Instagram,
-Threads, YouTube y X). Texto en `texto-publicacion.md`.
+## Texto en `texto-publicacion.md`.
 
 ## Nota
 
